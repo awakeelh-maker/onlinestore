@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Hayat AI School Management</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <h2>Al-Hayat AI</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active"><i class="fa-solid fa-grid-2"></i> Dashboard</a>
+                <a href="#" class="nav-item ai-glow"><i class="fa-solid fa-brain"></i> AI Insights</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-users"></i> Students</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-chalkboard-user"></i> Teachers</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-calendar-check"></i> Auto-Attendance</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-chart-line"></i> Analytics</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-wallet"></i> Finance</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-gear"></i> Settings</a>
+            </nav>
+            <div class="ai-status-card">
+                <div class="ai-pulse"></div>
+                <span>System Health: 100%</span>
+                <small>AI Agent Active</small>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div class="search-bar">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" placeholder="Ask AI to find student, generate report, etc...">
+                </div>
+                <div class="header-actions">
+                    <button class="ai-assistant-btn"><i class="fa-solid fa-sparkles"></i> AI Assistant</button>
+                    <div class="notification-bell">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="badge">3</span>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Admin&background=random" alt="Admin">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-area">
+                <div class="welcome-section">
+                    <h1>Welcome back, <span>Admin</span></h1>
+                    <p>Al-Hayat AI has optimized today's schedule and processed 45 automated tasks overnight.</p>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                        <div class="stat-info">
+                            <h3>1,245</h3>
+                            <p>Total Students</p>
+                        </div>
+                        <div class="stat-trend positive"><i class="fa-solid fa-arrow-up"></i> 12%</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon purple"><i class="fa-solid fa-robot"></i></div>
+                        <div class="stat-info">
+                            <h3>98.5%</h3>
+                            <p>Auto-Attendance Rate</p>
+                        </div>
+                        <div class="stat-trend positive"><i class="fa-solid fa-arrow-up"></i> 2%</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon orange"><i class="fa-solid fa-chart-pie"></i></div>
+                        <div class="stat-info">
+                            <h3>85%</h3>
+                            <p>Predicted Pass Rate</p>
+                        </div>
+                        <div class="stat-trend neutral"><i class="fa-solid fa-minus"></i> 0%</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green"><i class="fa-solid fa-sack-dollar"></i></div>
+                        <div class="stat-info">
+                            <h3>Rs 2.5M</h3>
+                            <p>Revenue (This Month)</p>
+                        </div>
+                        <div class="stat-trend positive"><i class="fa-solid fa-arrow-up"></i> 5%</div>
+                    </div>
+                </div>
+
+                <div class="main-grid">
+                    <!-- AI Insights -->
+                    <div class="glass-panel ai-panel">
+                        <div class="panel-header">
+                            <h2><i class="fa-solid fa-brain"></i> Latest AI Insights</h2>
+                            <button class="icon-btn"><i class="fa-solid fa-ellipsis"></i></button>
+                        </div>
+                        <div class="insight-list">
+                            <div class="insight-item warning">
+                                <div class="insight-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                                <div class="insight-text">
+                                    <h4>Attention Required: Class 10th Math</h4>
+                                    <p>AI detected a 15% drop in average test scores. Recommended action: Schedule remedial class.</p>
+                                </div>
+                                <button class="action-btn">Take Action</button>
+                            </div>
+                            <div class="insight-item success">
+                                <div class="insight-icon"><i class="fa-solid fa-check-circle"></i></div>
+                                <div class="insight-text">
+                                    <h4>Fee Reminders Sent</h4>
+                                    <p>Automated SMS and Emails sent to 120 parents with pending dues.</p>
+                                </div>
+                            </div>
+                            <div class="insight-item info">
+                                <div class="insight-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                                <div class="insight-text">
+                                    <h4>Timetable Optimized</h4>
+                                    <p>AI resolved teacher conflicts and generated a new optimized timetable for next week.</p>
+                                </div>
+                                <button class="action-btn">View</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions / Quick Chart placeholder -->
+                    <div class="glass-panel">
+                        <div class="panel-header">
+                            <h2>Performance Trend (AI Prediction)</h2>
+                        </div>
+                        <div class="chart-container">
+                            <div class="mock-chart">
+                                <div class="bar" style="height: 40%"><span>Jan</span></div>
+                                <div class="bar" style="height: 60%"><span>Feb</span></div>
+                                <div class="bar" style="height: 55%"><span>Mar</span></div>
+                                <div class="bar" style="height: 80%"><span>Apr</span></div>
+                                <div class="bar highlight" style="height: 90%"><span>May (Pred)</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
